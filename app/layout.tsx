@@ -3,13 +3,17 @@ import { profile } from "@/data/profile";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  // Needed so the link-preview image (app/opengraph-image.png) gets an absolute URL.
+  metadataBase: new URL("https://nagendra-rawat.vercel.app"),
   title: `${profile.name} | ${profile.role}`,
   description: profile.summary,
   openGraph: {
     title: `${profile.name} | ${profile.role}`,
     description: profile.summary,
     type: "website",
+    url: "/",
   },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
