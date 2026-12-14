@@ -146,6 +146,15 @@ export function StackDiagram() {
   const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
   const phaseRef = useRef<Phase>("ok");
   const logId = useRef(0);
+  // Mobile: the diagram scrolls sideways. Hide the swipe hint once the user has scrolled,
+  // and drop the right-edge fade when they reach the end.
+  const [swiped, setSwiped] = useState(false);
+  const [atEnd, setAtEnd] = useState(false);
+  const onScroll = (e: React.UIEvent<HTMLDivElement>) => {
+    const el = e.currentTarget;
+    if (el.scrollLeft > 24) setSwiped(true);
+    setAtEnd(el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+  };
 
   const push = (text: string, lvl: Log["lvl"] = "info") => {
     const d = new Date();
@@ -250,7 +259,8 @@ export function StackDiagram() {
       </div>
       <p className="s-hint">Hover or tap any box to see what I built there · try breaking it 👆</p>
 
-      <div className="lf-stack-scroll">
+      <div className={`s-scroll-wrap ${atEnd ? "is-end" : ""}`}>
+      <div className="lf-stack-scroll" onScroll={onScroll}>
         <div className="s-canvas">
           <svg className="ill ill-stack" viewBox={`0 0 ${VB.w} ${VB.h}`} role="img"
             aria-label="Architecture diagram: Next.js clients through Nginx to Dockerised Node.js, GraphQL and PHP services, events via RabbitMQ with retry and dead-letter queues to PM2 workers that sync Google Ads and write to MySQL, PostgreSQL, Redis and Elasticsearch, plus a Git to Docker to PM2 CI/CD lane">
@@ -493,6 +503,11 @@ export function StackDiagram() {
           )}
         </div>
       </div>
+      </div>
+      {/* Only shown on narrow screens, where the diagram is wider than the card. */}
+      <p className={`s-swipe ${swiped ? "is-done" : ""}`} aria-hidden="true">
+        <span className="s-swipe-hand">👆</span> Swipe the diagram to see more <span className="s-swipe-arrow">→</span>
+      </p>
 
       {/* live log stream */}
       <div className="s-logs">

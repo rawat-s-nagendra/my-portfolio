@@ -187,7 +187,6 @@ export default function LightPortfolio() {
           <p className="lf-caps" data-reveal>Every skill, wired together the way I build production systems</p>
           <div className="lf-stack-card" data-reveal>
             <StackDiagram />
-            <p className="lf-swipe">← swipe to explore →</p>
           </div>
         </section>
 
