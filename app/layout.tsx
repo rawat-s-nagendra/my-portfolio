@@ -9,6 +9,8 @@ export const metadata: Metadata = {
   title: `${profile.name} | ${profile.role}`,
   description: profile.summary,
   alternates: { canonical: "/" },
+  // Google Search Console ownership check.
+  verification: { google: "FYf-qUeuXrRYxvsDDhxCiG_AAzBklHT4TDOJBy5V8MY" },
   authors: [{ name: profile.name, url: site }],
   keywords: [
     profile.name, "Nagendra Rawat", "Senior Backend Engineer", "Node.js developer", "TypeScript",
