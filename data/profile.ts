@@ -58,14 +58,13 @@ export const projects: Project[] = [
     company: "Softtrix Tech Solutions",
     headline: "Next-gen SEO platform: keywords, rankings, audits, backlinks",
     description:
-      "SEO suite for agencies and marketers covering keyword research, desktop and mobile rank tracking, technical site audits (140+ checks, up to 100,000 pages per crawl), backlink monitoring, web analytics and scheduled white-label reports.",
+      "All-in-one SEO platform for agencies, marketers and businesses, offering rank tracking, keyword research, backlink monitoring, site audits, web analytics and automated, white-label client reporting.",
     highlights: [
-      "Node.js microservices backend powering keyword research, rank tracking, site audits and backlink monitoring.",
-      "RabbitMQ-driven job queues for long-running work: large site crawls, scheduled rank checks and report generation.",
-      "Site audit engine running 140+ on-page and technical checks across crawls of up to 100,000 pages.",
-      "Portfolio grouping of 1,000+ URLs across domains, with automated, branded reports on a schedule.",
+      "Built Node.js microservices powering core SEO capabilities: Google rank tracking across desktop and mobile, keyword research, backlink monitoring and large-scale site audit crawls.",
+      "Designed asynchronous, queue-based processing for long-running crawl, ranking and data-collection jobs, keeping the platform responsive under heavy workloads.",
+      "Developed multi-tenant APIs and the scheduled report-generation backend that let agencies manage multiple clients, portfolios and branded, automated reports.",
     ],
-    stack: ["Node.js", "TypeScript", "Express", "Next.js", "MySQL", "RabbitMQ", "Microservices"],
+    stack: ["Node.js", "TypeScript", "Express", "Next.js", "MySQL", "RabbitMQ", "Redis"],
     images: [
       { src: "/projects/ranktunez-audit.png", alt: "Ranktunez site audit project list" },
       { src: "/projects/ranktunez-analytics.png", alt: "Ranktunez web analytics card" },

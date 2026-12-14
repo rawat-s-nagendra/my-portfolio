@@ -210,6 +210,19 @@ html:has(.v2.dark), body:has(.v2.dark) { background: #171c28; }
 .lf-project-head { color: var(--primary); font-size: 14px; font-weight: 600; }
 .v2.dark .lf-project-head { color: var(--primary-2); }
 .lf-project-desc { color: var(--sub); font-size: 14px; line-height: 1.6; }
+.lf-built { border: 1px solid var(--line); border-radius: 10px; background: var(--soft); }
+.lf-built summary {
+  cursor: pointer; list-style: none; padding: 10px 14px; font-size: 13px; font-weight: 700; color: var(--primary);
+  display: flex; align-items: center; gap: 6px; user-select: none;
+}
+.v2.dark .lf-built summary { color: var(--primary-2); }
+.lf-built summary::-webkit-details-marker { display: none; }
+.lf-built summary::before { content: "▸"; transition: transform .2s; display: inline-block; }
+.lf-built[open] summary::before { transform: rotate(90deg); }
+.lf-built summary span { color: var(--sub); font-weight: 500; }
+.lf-built ul { padding: 0 14px 14px; display: grid; gap: 8px; }
+.lf-built li { font-size: 13px; line-height: 1.55; color: var(--sub); padding-left: 14px; position: relative; animation: rise .35s ease-out both; }
+.lf-built li::before { content: ""; position: absolute; left: 0; top: 8px; width: 5px; height: 5px; border-radius: 50%; background: var(--primary-2); }
 .lf-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
 .lf-chips span { font-size: 12px; padding: 4px 10px; border-radius: 999px; background: var(--soft); color: var(--primary); font-weight: 500; }
 .v2.dark .lf-chips span { color: var(--primary-2); }

@@ -248,6 +248,12 @@ export default function LightPortfolio() {
                   <h3>{projectEmoji[p.name]} {p.name}</h3>
                   <p className="lf-project-head">{p.headline}</p>
                   <p className="lf-project-desc">{p.description}</p>
+                  <details className="lf-built">
+                    <summary>What I built <span>({p.highlights.length})</span></summary>
+                    <ul>
+                      {p.highlights.map((h) => <li key={h}>{h}</li>)}
+                    </ul>
+                  </details>
                   <div className="lf-chips">
                     {p.stack.slice(0, 6).map((t) => <span key={t}>{t}</span>)}
                   </div>
