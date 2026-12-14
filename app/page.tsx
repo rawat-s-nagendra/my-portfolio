@@ -269,7 +269,7 @@ export default function LightPortfolio() {
                   <div>
                     <h3>{ed.school}</h3>
                     <p className="lf-edu-degree">{ed.degree}</p>
-                    <p className="lf-edu-year">Graduated {ed.year}</p>
+                    <p className="lf-edu-year">{ed.level} · {ed.year}</p>
                   </div>
                 </div>
               ))}

@@ -153,6 +153,6 @@ export const stackNotes: Record<string, { title: string; text: string }> = {
 };
 
 export const education = [
-  { degree: "Master of Computer Applications", school: "Uttarakhand Technical University", year: "2018" },
-  { degree: "Bachelor of Computer Applications", school: "HNB Garhwal University", year: "2016" },
+  { degree: "Master of Computer Applications", school: "Uttarakhand Technical University", level: "Postgraduate", year: "2018" },
+  { degree: "Bachelor of Computer Applications", school: "HNB Garhwal University", level: "Undergraduate", year: "2016" },
 ];
