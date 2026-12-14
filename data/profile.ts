@@ -88,7 +88,7 @@ export const projects: Project[] = [
       "Handled per-platform rate limits and OAuth token refresh for uninterrupted publishing.",
     ],
     stack: ["Node.js", "Express", "MySQL", "Redis", "React.js", "OAuth"],
-    images: [],
+    images: [{ src: "/projects/socialblaze-workflow.webp", alt: "SocialBlaze AI post writer, content calendar and multi-channel publishing" }],
   },
 ];
 

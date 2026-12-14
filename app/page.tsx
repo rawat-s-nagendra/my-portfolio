@@ -254,7 +254,7 @@ export default function LightPortfolio() {
                     </ul>
                   </details>
                   <div className="lf-chips">
-                    {p.stack.slice(0, 6).map((t) => <span key={t}>{t}</span>)}
+                    {p.stack.slice(0, 8).map((t) => <span key={t}>{t}</span>)}
                   </div>
                   <a className="lf-btn lf-btn-sm" href={p.url} target="_blank" rel="noopener">Visit website</a>
                 </div>
