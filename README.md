@@ -26,7 +26,7 @@ All text lives in `data/profile.ts`:
 Files:
 
 - **Photo:** `public/photo.webp` (shown on the site). `public/photo.jpg` is the original.
-- **Resume:** replace `public/resume.pdf`.
+- **Resume:** `public/Nagendra-Rawat-Resume.pdf`. When you replace it, use a new file name and update `profile.resume`, because Vercel's CDN can keep serving an old file at the same path.
 - **Screenshots:** add to `public/projects/` and list them under the project's `images`.
 
 ## Code layout

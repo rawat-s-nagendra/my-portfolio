@@ -11,8 +11,9 @@ export const profile = {
     "I design and scale Node.js backends: event-driven microservices, high-volume data pipelines and multi-tenant SaaS platforms. Over 7 years I've led a re-architecture that cut server costs by 50%, run a 20+ service ecosystem in production, and mentored teams on API design and system scalability.",
   // Photo shown in the hero. photo.webp is a web-sized copy of photo.jpg (set to "" to hide).
   photo: "/photo.webp" as string,
-  // Resume: drop your PDF at public/resume.pdf to enable the download button.
-  resume: "/resume.pdf",
+  // Resume: drop your PDF at public/Nagendra-Rawat-Resume.pdf. When you replace it, give it a
+  // new file name, because Vercel's CDN can keep serving an old file at the same path.
+  resume: "/Nagendra-Rawat-Resume.pdf",
 };
 
 export const contact = {
