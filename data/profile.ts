@@ -16,6 +16,9 @@ export const profile = {
   resume: "/Nagendra-Rawat-Resume.pdf",
 };
 
+// Public address of the site. Change this if you move to a custom domain.
+export const site = "https://nagendra-rawat.vercel.app";
+
 export const contact = {
   email: "srawat.nagendra@gmail.com",
   phone: "+91 9557590293",
