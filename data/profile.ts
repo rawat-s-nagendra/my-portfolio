@@ -9,6 +9,9 @@ export const profile = {
   availability: "Open to senior backend roles",
   summary:
     "I design and scale Node.js backends: event-driven microservices, high-volume data pipelines and multi-tenant SaaS platforms. Over 7 years I've led a re-architecture that cut server costs by 50%, run a 20+ service ecosystem in production, and mentored teams on API design and system scalability.",
+  // Search-result snippet: keep it under ~155 characters, Google cuts off the rest.
+  seoDescription:
+    "Senior Backend Engineer with 7+ years in Node.js and TypeScript. Builds event-driven microservices, data pipelines and multi-tenant SaaS. See the live demo.",
   // Photo shown in the hero. photo.webp is a web-sized copy of photo.jpg (set to "" to hide).
   photo: "/photo.webp" as string,
   // Resume: drop your PDF at public/Nagendra-Rawat-Resume.pdf. When you replace it, give it a

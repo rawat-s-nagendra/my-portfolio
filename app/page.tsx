@@ -16,7 +16,7 @@ const script = Dancing_Script({ subsets: ["latin"], weight: "700", variable: "--
 
 export const metadata: Metadata = {
   title: `${profile.name} | ${profile.role}`,
-  description: profile.summary,
+  description: profile.seoDescription,
 };
 
 type CSSVars = React.CSSProperties & Record<`--${string}`, string | number>;
@@ -131,7 +131,9 @@ export default function LightPortfolio() {
         <section className="lf-wrap lf-greeting">
           <div className="lf-greeting-text">
             <h1 className="rise" style={delay(0)}>
-              Hi all, I&apos;m {first} <span className="lf-wave">👋</span>
+              {/* Full name and role for search engines and screen readers; not shown on screen. */}
+              <span className="sr-only">{profile.name}, {profile.role}. </span>
+              Hi all, I&apos;m {first} <span className="lf-wave" aria-hidden="true">👋</span>
             </h1>
             <p className="lf-greeting-sub rise" style={delay(1)}>
               A passionate {profile.role} 🚀 with 7+ years of building scalable Node.js systems:

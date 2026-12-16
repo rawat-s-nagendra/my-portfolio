@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   // Needed so the link-preview image (app/opengraph-image.png) gets an absolute URL.
   metadataBase: new URL(site),
   title: `${profile.name} | ${profile.role}`,
-  description: profile.summary,
+  description: profile.seoDescription,
   alternates: { canonical: "/" },
   // Google Search Console ownership check.
   verification: { google: "FYf-qUeuXrRYxvsDDhxCiG_AAzBklHT4TDOJBy5V8MY" },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: `${profile.name} | ${profile.role}`,
-    description: profile.summary,
+    description: profile.seoDescription,
     type: "profile",
     url: "/",
   },
